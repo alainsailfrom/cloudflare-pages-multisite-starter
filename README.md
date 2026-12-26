@@ -26,11 +26,10 @@ The example is a fictional network of city guide sites ("Example City Guides": H
 │   └── hill-city/
 ├── functions/
 │   └── api/contact.js       # Example Pages Function (form endpoint)
-├── checklists/
+└── checklists/
 │   ├── seo.md
 │   ├── sitemap.md
 │   └── deployment.md
-└── .github/workflows/build.yml
 ```
 
 ## Build
