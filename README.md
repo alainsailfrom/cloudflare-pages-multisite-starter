@@ -27,9 +27,9 @@ The example is a fictional network of city guide sites ("Example City Guides": H
 ├── functions/
 │   └── api/contact.js       # Example Pages Function (form endpoint)
 └── checklists/
-│   ├── seo.md
-│   ├── sitemap.md
-│   └── deployment.md
+    ├── seo.md
+    ├── sitemap.md
+    └── deployment.md
 ```
 
 ## Build
