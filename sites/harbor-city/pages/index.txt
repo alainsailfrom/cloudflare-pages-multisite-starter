@@ -1,0 +1,11 @@
+title: Harbor City Guide
+description: An example city guide home page for Harbor City.
+slug:
+
+# Welcome to Harbor City
+
+This is placeholder content for a fictional city. Replace it with your own guide.
+
+## Getting around
+
+Harbor City's waterfront is walkable, and the example ferry runs every half hour.

@@ -1,0 +1,16 @@
+{
+  "name": "Harbor City Guide",
+  "url": "https://harbor-city.example.com",
+  "description": "Example guide to Harbor City.",
+  "lang": "en",
+  "nav": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Things to do",
+      "href": "/things-to-do/"
+    }
+  ]
+}

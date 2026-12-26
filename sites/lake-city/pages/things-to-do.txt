@@ -1,0 +1,13 @@
+title: Things to do in Lake City
+description: Placeholder ideas for a day in Lake City.
+slug: things-to-do
+
+# Things to do in Lake City
+
+## Lakeside trail
+
+Walk the loop trail around the lake.
+
+## Sunset point
+
+The west shore is the example spot for sunsets.

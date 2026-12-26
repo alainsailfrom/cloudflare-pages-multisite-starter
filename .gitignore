@@ -1,0 +1,14 @@
+# Build output
+sites/*/dist/
+
+# Dependencies and local tooling
+node_modules/
+.wrangler/
+.cache/
+
+# Secrets
+.env
+.env.*
+.dev.vars
+
+.DS_Store

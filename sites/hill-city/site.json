@@ -1,0 +1,16 @@
+{
+  "name": "Hill City Guide",
+  "url": "https://hill-city.example.com",
+  "description": "Example guide to Hill City.",
+  "lang": "en",
+  "nav": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Things to do",
+      "href": "/things-to-do/"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+title: Things to do in Hill City
+description: Placeholder ideas for a day in Hill City.
+slug: things-to-do
+
+# Things to do in Hill City
+
+## Ridge Road overlook
+
+A short walk leads to the overlook.
+
+## Hillside gardens
+
+The example gardens are open daily in spring and summer.

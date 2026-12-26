@@ -1,0 +1,13 @@
+title: Things to do in Harbor City
+description: Placeholder ideas for a day in Harbor City.
+slug: things-to-do
+
+# Things to do in Harbor City
+
+## Waterfront walk
+
+Stroll the harbor promenade and watch the boats come in.
+
+## Old market
+
+Browse the weekend market near the old lighthouse.

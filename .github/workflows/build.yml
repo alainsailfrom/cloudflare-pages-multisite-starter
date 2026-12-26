@@ -1,0 +1,23 @@
+name: Build sites
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build all sites
+        run: python3 build.py
+      - name: Check expected output
+        run: |
+          for site in harbor-city lake-city hill-city; do
+            test -f "sites/$site/dist/index.html"
+            test -f "sites/$site/dist/sitemap.xml"
+            test -f "sites/$site/dist/robots.txt"
+          done

@@ -1,0 +1,11 @@
+title: Hill City Guide
+description: An example city guide home page for Hill City.
+slug:
+
+# Welcome to Hill City
+
+This is placeholder content for a fictional city. Replace it with your own guide.
+
+## Views
+
+The example overlook sits at the top of Ridge Road.

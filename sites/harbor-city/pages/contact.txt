@@ -1,0 +1,7 @@
+title: Contact Harbor City Guide
+description: How to reach the Harbor City Guide team.
+slug: contact
+
+# Contact
+
+Send questions to hello@example.com.

@@ -1,0 +1,11 @@
+title: Lake City Guide
+description: An example city guide home page for Lake City.
+slug:
+
+# Welcome to Lake City
+
+This is placeholder content for a fictional city. Replace it with your own guide.
+
+## On the water
+
+Example boat rentals are available at the north shore dock.
